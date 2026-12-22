@@ -11,7 +11,7 @@ h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:1.6rem}
 </head>
 <body>
 <h1>Portland Events Privacy Policy</h1>
-<p>Last updated: December 21, 2026</p>
+<p>Last updated: December 22, 2026</p>
 
 <p>Portland Events is an Android app from NightOak that collects Portland-area event listings in one place. This page explains what information the app uses and why.</p>
 
@@ -21,8 +21,8 @@ h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:1.6rem}
 <h2>Event sources</h2>
 <p>To build the event list, the app downloads public listings from local publications and venue websites, such as Willamette Week, Portland Mercury, Shift2Bikes, PDX Pipeline, Portland Living on the Cheap and Portland venue calendars. These sites see an ordinary web request from your device, as they would if you visited them in a browser.</p>
 
-<h2>Optional Google sign-in and cloud sync</h2>
-<p>If you choose to sign in with your Google account, the app uses Firebase Authentication to identify you and Google Cloud Firestore to store your preferences (such as your active profile, date window, theme, calendar preference and free, all-ages or sober-only filters) and your saved events, so they can sync across devices. If you don't sign in, nothing is synced.</p>
+<h2>Optional sign-in and cloud sync</h2>
+<p>If you choose to sign in with your Google account or with an email address and password, the app uses Firebase Authentication to identify you and Google Cloud Firestore to store your preferences (such as your active profile, date window, theme, calendar preference and free, all-ages or sober-only filters) and your saved events, so they can sync across devices. If you don't sign in, nothing is synced.</p>
 
 <h2>Optional AI event suggestions</h2>
 <p>If you use the AI suggestion feature, the question you type and the current list of events are sent to Google's Gemini model through Firebase AI Logic to generate an answer. Don't include personal information in those questions.</p>
@@ -31,13 +31,16 @@ h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:1.6rem}
 <p>The app uses Google Firebase services to keep it working well:</p>
 <ul>
 <li>Firebase Crashlytics collects crash reports and basic device information (such as device model and Android version) so bugs can be fixed.</li>
-<li>Google Analytics for Firebase collects anonymous usage events, such as when listings refresh or which date window is chosen, to understand how the app is used.</li>
+<li>Google Analytics for Firebase collects anonymous usage events, such as when listings refresh, which date window is chosen, which event categories are opened or saved, and when a search is started (the words you search for are not sent), to understand how the app is used.</li>
+<li>Firebase Performance Monitoring measures how quickly screens and event listings load on real devices.</li>
 <li>Firebase Remote Config and App Check help the app load settings and confirm that requests come from the genuine app.</li>
+<li>Firebase Cloud Messaging delivers notifications, such as weekly event roundups. It uses a device token that identifies the app install, not you.</li>
+<li>Google Play may ask you to rate the app or offer an app update. Those prompts are handled by Google Play.</li>
 </ul>
-<p>The app does not use advertising, does not use your advertising ID, and does not sell your information.</p>
+<p>The app may show a clearly labeled "Sponsored" event. It does not use advertising networks, does not use your advertising ID, does not track you for ads, and does not sell your information.</p>
 
 <h2>Permissions</h2>
-<p>The app only asks for internet and network-state access. It does not read your contacts, location, photos or files. Adding an event to your calendar opens your calendar app, where you choose whether to save it.</p>
+<p>The app asks for internet and network-state access, and on Android 13 and later it asks once for permission to show notifications. You can say no or turn notifications off at any time in your phone's settings. It does not read your contacts, location, photos or files. Adding an event to your calendar opens your calendar app, where you choose whether to save it.</p>
 
 <h2>Sharing</h2>
 <p>Information is shared only with the Google Firebase and Google Cloud services described above, which process it on NightOak's behalf. Google's own privacy policy applies to those services: https://policies.google.com/privacy</p>
