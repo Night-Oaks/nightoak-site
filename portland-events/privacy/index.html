@@ -5,49 +5,89 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portland Events Privacy Policy</title>
 <style>
-body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#222}
+body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#222;overflow-wrap:break-word}
 h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:1.6rem}
+li{margin-bottom:.35rem}a{color:#2f5d46}
 </style>
 </head>
 <body>
 <h1>Portland Events Privacy Policy</h1>
-<p>Last updated: December 25, 2026</p>
+<p>Last updated: December 29, 2026</p>
 
-<p>Portland Events is an Android app from NightOak that collects Portland-area event listings in one place. This page explains what information the app uses and why.</p>
+<p>Portland Events is a free Android app from NightOak that gathers public event listings for the Portland area. You can use it without an account. This page explains what the app keeps, what it sends and how to delete it.</p>
+<p>Want to delete your account? <a href="/portland-events/delete-account/">Here is how, with or without the app.</a></p>
 
-<h2>Information stored on your device</h2>
-<p>Your likes, hidden events, filters, profile preset, theme and other settings are saved on your phone. The app keeps a local copy of event listings so it can show them quickly.</p>
+<h2>What stays on your phone</h2>
+<p>The app keeps event listings, your plans, likes and hidden events, your filters, keywords, favorite venues, profile preset, theme and other settings on your phone. If you don't sign in, we don't receive your list of plans, likes and hidden events, or your settings. The app does send the usage information described below.</p>
+<p>The app keeps its data out of Google's cloud backup. If you move to a new phone with Android's own phone-to-phone copy (Android 12 or later), your plans and settings can come along.</p>
 
-<h2>Event sources</h2>
-<p>To build the event list, the app downloads public listings from local publications and venue websites, such as Willamette Week, Portland Mercury, Shift2Bikes, PDX Pipeline, Portland Living on the Cheap and Portland venue calendars. These sites see an ordinary web request from your device, as they would if you visited them in a browser.</p>
+<h2>Where listings come from</h2>
+<p>The app downloads public listings straight from local publications, community calendars and venue websites, such as Willamette Week, Portland Mercury, Shift2Bikes, PDX Pipeline and Living on the Cheap. It does this when you refresh and about once a day in the background. Event pictures come from the web too. Those sites see an ordinary web request from your phone, including its internet (IP) address.</p>
+<p>In Settings you can add a contact email that the app then sends to the listing sites along with its requests. The field is empty unless you fill it in.</p>
 
-<h2>Optional sign-in and cloud sync</h2>
-<p>If you choose to sign in with your Google account or with an email address and password, the app uses Firebase Authentication to identify you and Google Cloud Firestore to store your preferences (such as your active profile, date window, theme, calendar preference and free, all-ages or sober-only filters) and your saved events, so they can sync across devices. If you don't sign in, nothing is synced.</p>
-
-<h2>Optional AI event suggestions</h2>
-<p>If you use the AI suggestion feature, the question you type and the current list of events are sent to Google's Gemini model through Firebase AI Logic to generate an answer. Don't include personal information in those questions.</p>
-
-<h2>App performance and crash reports</h2>
-<p>The app uses Google Firebase services to keep it working well:</p>
+<h2>If you sign in</h2>
+<p>Signing in is optional. You can use your Google account, or an email address and password. If you've used Google to sign in before, the app may sign you in with that account again when its first screen opens. Google Firebase Authentication handles the sign-in. It keeps your email address, an account ID, when you signed up and last signed in, and, if you use Google, the name and profile picture link from your Google account. If you choose a password, Google stores it in scrambled form and we can't read it. Google also keeps the IP addresses used to sign in for a few weeks.</p>
+<p>While you're signed in, the app keeps a copy of these in Google Cloud Firestore, on servers in the United States, so that they follow you to your other devices:</p>
 <ul>
-<li>Firebase Crashlytics collects crash reports and basic device information (such as device model and Android version) so bugs can be fixed.</li>
-<li>Google Analytics for Firebase collects anonymous usage events, such as when listings refresh, which date window is chosen, which event categories are opened or saved, and when a search is started (the words you search for are not sent), to understand how the app is used.</li>
-<li>Firebase Performance Monitoring measures how quickly screens and event listings load on real devices.</li>
-<li>Firebase Remote Config and App Check help the app load settings and confirm that requests come from the genuine app.</li>
-<li>Firebase Cloud Messaging delivers notifications, such as weekly event roundups. It uses a device token that identifies the app install, not you.</li>
-<li>Google Play may ask you to rate the app or offer an app update. Those prompts are handled by Google Play.</li>
+<li>Events you save, plan, mark as attended, like or hide: the title, category, venue, day, link and your choice.</li>
+<li>Settings: profile preset, date range, theme, calendar choice, and the free only, all ages and sober filters.</li>
 </ul>
-<p>The app may show a clearly labeled "Sponsored" event. It does not use advertising networks, does not use your advertising ID, does not track you for ads, and does not sell your information.</p>
+<p>Your saved events and settings can say something personal, for example if you pick the "Clean &amp; Sober" preset. They are stored with your account so that they sync. We don't use them for anything else.</p>
+<p>In the app, only you can open this copy, from your own account. At NightOak, access is limited to whoever runs the app's database, and is used only to keep the app working or to answer your request.</p>
 
-<h2>Permissions</h2>
-<p>The app asks for internet and network-state access, and on Android 13 and later it asks once for permission to show notifications. You can say no or turn notifications off at any time in your phone's settings. It does not read your contacts, photos or files. Adding an event to your calendar opens your calendar app, where you choose whether to save it.</p>
-<p>Location is optional. If you choose to use your location for "Near me", the app asks for permission to see your approximate location, never your precise one. It uses that location on your phone to work out how far away events are and to sort them. The app does not send your location to NightOak or save it, and it does not check it in the background. If you have already given permission, the app checks your approximate location again when you open it. You can say no and pick a Portland area instead, or take the permission back at any time in your phone's settings.</p>
+<h2>Usage and crash information</h2>
+<p>The app uses Google Firebase to see what works and what breaks. This happens whether or not you sign in. It is recorded under an ID for the app install, not under your name, email address or account.</p>
+<ul>
+<li><strong>Google Analytics:</strong> the screens you open, whether listings loaded, the date range you pick, that you started a search (not what you typed), that you saved or removed a plan, that you exported your events, and the category of events that you open, like, hide or add to a calendar. A category can be personal, such as "Sober &amp; Recovery" or "LGBTQ+ and Community". Event titles and your profile preset are not sent. Google adds general details, such as your phone model, Android and app version, language, and an approximate location, such as your city, that it works out from your IP address.</li>
+<li><strong>Crashlytics:</strong> technical details of a crash or error, with your phone model, Android version and what the app was doing just before. When the app reports an error that it has handled itself, it first removes email and web addresses from the message.</li>
+<li><strong>Performance Monitoring:</strong> how fast the app starts and how long downloads take, with the name of the listing site and your IP address.</li>
+<li><strong>Remote Config:</strong> settings that we can change without an app update. Google sees details such as your country, language, time zone and app version.</li>
+<li><strong>App Check with Google Play Integrity:</strong> a check by Google that requests come from the real app on a real phone.</li>
+</ul>
+<p>The app has no ad networks, doesn't use your advertising ID and doesn't sell your information. It can show an event marked "Sponsored". That event isn't picked from information about you.</p>
 
-<h2>Sharing</h2>
-<p>Information is shared only with the Google Firebase and Google Cloud services described above, which process it on NightOak's behalf. Google's own privacy policy applies to those services: https://policies.google.com/privacy</p>
+<h2>Map</h2>
+<p>The map on the Explore screen is Google Maps. When it's shown, Google receives your IP address, details about your phone, an ID for the map on your phone, and how you move the map. <a href="https://policies.google.com/privacy">Google's privacy policy</a> covers this.</p>
 
-<h2>Keeping and deleting your information</h2>
-<p>You can clear the app's local data at any time in your phone's settings or by uninstalling the app. To have cloud-synced data from a signed-in account deleted, email us and we'll remove it.</p>
+<h2>Location</h2>
+<p>The app doesn't ask for your phone's location and doesn't use it. Google Analytics works out an approximate location from your IP address, as described above.</p>
+
+<h2>Notifications</h2>
+<p>On Android 13 and later, the app asks for permission to show notifications only after you turn on an alert in Settings. Older versions of Android allow notifications from the start. Once they're allowed, the weekly alerts are on until you turn them off. Google Firebase Cloud Messaging gives your app install an ID so that weekly alerts can reach it. The "free entry" alerts are worked out on your phone. You can turn alerts off in Settings at any time.</p>
+
+<h2>Calendar, sharing and other apps</h2>
+<p>When you add an event to your calendar, share it, open its website or look it up in a maps app, the app hands the details to the app you use for that. Exports that you save go to your phone's Downloads folder. The app doesn't read your calendar, contacts, photos or files.</p>
+<p>Google Play handles app updates, update prompts and ratings.</p>
+
+<h2>Who gets your information</h2>
+<ul>
+<li>Google, which provides the Firebase, Google Cloud, Google Maps and Google Play services named above.</li>
+<li>The listing sites, which see the web requests described above.</li>
+<li>Our email provider, Fastmail, if you write to us.</li>
+</ul>
+<p>We share it with nobody else, unless the law requires it.</p>
+
+<h2>How it's protected</h2>
+<p>The app sends information over encrypted connections. Google stores the synced copy encrypted, and access rules let each account open only its own copy.</p>
+
+<h2>How long it's kept</h2>
+<ul>
+<li><strong>On your phone:</strong> until you remove it, clear the app's storage or uninstall the app.</li>
+<li><strong>Your account and synced copy:</strong> until you delete them. Google can then take up to 180 days to clear them from its backups.</li>
+<li><strong>Google Analytics:</strong> single events for about 2 months. What belongs to the ID of your app install is kept for about 14 months after you last used the app. Totals that don't point to anyone can be kept longer.</li>
+<li><strong>Crashlytics:</strong> 90 days. Then Google starts deleting it.</li>
+<li><strong>Performance Monitoring:</strong> 30 days for anything with an IP address, 60 days for the rest.</li>
+<li><strong>App install ID in Firebase:</strong> it has no fixed end date. You get a new one when you reinstall the app.</li>
+<li><strong>Emails you send us:</strong> until we no longer need them to help you, or until you ask us to delete them.</li>
+</ul>
+
+<h2 id="delete">Deleting your information</h2>
+<ul>
+<li><strong>On your phone:</strong> clear the app's storage in Android's settings, or uninstall the app.</li>
+<li><strong>Your account and synced copy:</strong> in the app, open Settings and choose Delete Account.</li>
+<li><strong>Without the app:</strong> write to <a href="mailto:help@nightoak.org">help@nightoak.org</a>.</li>
+</ul>
+<p>The page <a href="/portland-events/delete-account/">Delete your Portland Events account</a> has the steps, and says what is deleted and what stays.</p>
 
 <h2>Children</h2>
 <p>Portland Events is a general audience app and is not directed at children under 13.</p>
@@ -56,6 +96,6 @@ h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:1.6rem}
 <p>If this policy changes, the updated version will be posted on this page with a new date.</p>
 
 <h2>Contact</h2>
-<p>Questions or deletion requests: help@nightoak.org</p>
+<p>NightOak, <a href="mailto:help@nightoak.org">help@nightoak.org</a>. Write to us with any question about your privacy in the app.</p>
 </body>
 </html>
