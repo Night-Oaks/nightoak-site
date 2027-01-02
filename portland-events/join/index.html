@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test the Portland Events app</title>
+<meta name="description" content="All Portland events. One place. Four short steps to test the free Android app.">
+<meta property="og:title" content="Test the Portland Events app">
+<meta property="og:description" content="All Portland events. One place. Free Android app, built locally in Portland.">
+<meta property="og:image" content="https://nightoak.org/portland-events/join/banner.jpg">
+<meta name="theme-color" content="#02263e">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Heading;src:url(heading.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Text;src:url(text.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Text;src:url(text-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#001b26;color:#fbeed9;font:500 1.0625rem/1.55 Text,system-ui,sans-serif}
+.top{background:#02263e;text-align:center;padding:1.4rem 1.25rem 0}
+.brand{display:inline-flex;align-items:center;gap:.65rem;font-weight:700}
+.brand img{border-radius:11px}
+h1{font:800 clamp(3rem,14vw,5.6rem)/.96 Heading,Impact,sans-serif;text-transform:uppercase;margin:1.2rem auto .6rem;max-width:12ch;text-wrap:balance}
+.sub{margin:0 auto;max-width:34ch}
+.scene{background:linear-gradient(#02263e,#001b26 1400px)}
+.scene>div{position:relative;max-width:1024px;margin:0 auto;padding-top:min(53%,543px)}
+.scene>div::before{content:"";position:absolute;top:0;left:0;width:100%;aspect-ratio:2/3;background:url(background.jpg) top/100%;-webkit-mask-image:linear-gradient(transparent,#000 7%,#000 60%,transparent);mask-image:linear-gradient(transparent,#000 7%,#000 60%,transparent)}
+@media(min-width:1025px){.scene>div::before{-webkit-mask-image:linear-gradient(transparent,#000 7%,#000 60%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(transparent,#000 7%,#000 60%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}}
+@media(min-width:700px){h1{max-width:20ch}}
+main{position:relative;max-width:600px;margin:0 auto;padding:0 1.25rem 2.5rem}
+h2{font:800 2.5rem/1.05 Heading,Impact,sans-serif;text-align:center;margin:0 0 .3rem}
+.lead{text-align:center;max-width:34ch;margin:0 auto}
+ol{list-style:none;margin:1.8rem 0 0;padding:0}
+li{display:grid;grid-template-columns:72px 1fr;column-gap:1rem;padding:1.5rem 0;border-top:1px solid #2c5260}
+li img{width:72px;height:72px;border-radius:16px}
+.n{font-weight:700;font-size:.95rem;color:#ffc978}
+h3{font:800 1.85rem/1.08 Heading,Impact,sans-serif;margin:.05rem 0 .3rem}
+p{margin:.25rem 0}
+.go{grid-column:1/-1;text-align:center;margin-top:1rem;padding:.9rem 1.1rem;border-radius:999px;background:#ffc978;color:#241500;font-weight:700;text-decoration:none}
+.go:hover{background:#ffdba3}
+a{color:#ffc978}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.note{border-top:1px solid #2c5260;padding-top:1.2rem;font-size:.97rem}
+.note p+p{margin-top:.8rem}
+footer{text-align:center;padding:0 1.25rem 2.5rem;font-size:.95rem}
+</style>
+</head>
+<body>
+<div class="top">
+<div class="brand"><img src="icon.png" alt="" width="44" height="44">Portland Events</div>
+<h1>All Portland events. One place.</h1>
+<p class="sub">Live music, markets, festivals and local adventures, with free, sober and all-ages options.</p>
+</div>
+<div class="scene"><div>
+<main>
+<h2>Find something to do!</h2>
+<p class="lead">Get early access to the free Android app, built locally in Portland.</p>
+<ol>
+<li><img src="step-1.png" alt="" width="72" height="72"><div><span class="n">Step 1</span><h3>Join the tester group</h3><p>Use the same Google account you use in the Play Store, and tap Join group. Then come back here.</p></div><a class="go" href="https://accounts.google.com/AccountChooser?continue=https://groups.google.com/g/portland-events-testers/about">Join the group</a></li>
+<li><img src="step-2.png" alt="" width="72" height="72"><div><span class="n">Step 2</span><h3>Become a tester</h3><p>Pick the same account, and tap Become a tester.</p></div><a class="go" href="https://accounts.google.com/AccountChooser?continue=https://play.google.com/apps/testing/com.aistudio.portlandevents.pdxklm">Become a tester</a></li>
+<li><img src="step-3.png" alt="" width="72" height="72"><div><span class="n">Step 3</span><h3>Install the app</h3><p>This opens Portland Events in the Play Store. Tap Install.</p></div><a class="go" href="https://play.google.com/store/apps/details?id=com.aistudio.portlandevents.pdxklm">Install Portland Events</a></li>
+<li><img src="step-4.png" alt="" width="72" height="72"><div><span class="n">Step 4</span><h3>Keep it for 14 days</h3><p>Open it every few days, then tell me what you love and what bugs you: <a href="mailto:help@nightoak.org">help@nightoak.org</a></p></div></li>
+</ol>
+<div class="note"><p>For Android phones, ages 18 and up.</p><p>If the Play Store says the app isn't available, check that you used the same Google account in every step.</p></div>
+</main>
+</div></div>
+<footer>Made in Portland by Echoe at NightOak. <a href="/portland-events/privacy/">Privacy policy</a></footer>
+</body>
+</html>
